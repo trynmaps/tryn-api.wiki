@@ -10,7 +10,7 @@ When you're looking to make interactive dynamic visualizations that are generate
 
 ### When should I not use the API?
 
-If you're looking to analyze data of more than a few hours, and are looking for something specific (eg. all Muni 14 trips in the past year). Just contact us (create an issue called dataset request in this repo) for instructions on accessing our daily and monthly datasets.
+If you're looking to analyze data of more than a few hours, or are looking for something specific (eg. all Muni 14 trips in the past year). Just contact us (create an issue called dataset request in this repo) for instructions on accessing our daily and monthly datasets.
 
 ### How big can the time interval be?
 
