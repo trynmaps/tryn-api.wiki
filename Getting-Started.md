@@ -28,7 +28,7 @@ Currently you can set the transit agency and routes. We plan on adding requestin
 
 Stay tuned!
 
-## How do I get started?
+### How do I start?
 
 Try out a query here: https://bit.ly/2Os81Qv
 
