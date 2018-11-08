@@ -16,7 +16,7 @@ If you're looking to analyze data of more than a few hours, and are looking for 
 
 We don't have any set limit, but we also don't have any pagination or streaming set up. If it times out in our database (over 10 seconds), then the response will be empty. For San Francisco, time intervals of up to a few hours will succeed, and will return tens of thousands of vehicles. For larger intervals, see the previous question.
 
-## What timezone should I use?
+### What timezone should I use?
 
 Note that API input must be in UTC epoch in milliseconds. API output (the `vtime` fields) is in UTC, as are our datasets.
 
