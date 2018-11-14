@@ -34,6 +34,6 @@ Try out a query here: https://bit.ly/2Os81Qv
 
 [October 17, 2018] Try out a query with PointReliability (https://github.com/trynmaps/orion/wiki/%5BArchived%5D-Point-Reliability) and with only one route requested here: https://bit.ly/2QZK5Ro
 
-It returns all Muni buses running on the 14, 14R, and 49 routes between 4pm and 6pm (PST) on March 28, 2018.
+It returns all Muni buses running on the 14, 14R, and 49 routes between 4pm and 6pm (US/Pacific) on March 28, 2018.
 
 You can learn more about our GraphQL types and schema by clicking on Docs at the top-right of the page.
