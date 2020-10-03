@@ -1,8 +1,8 @@
 ### OpenTransit's API uses GraphQL. Read more about GraphQL here: http://graphql.org/
 
-### What can I access?
+### What can I access? 
 
-You can access the locations of all Muni (San Francisco), TTC (Toronto), and Marin Transit (Marin County) vehicles during any time interval (December 2017 - now).
+You can access the locations of all Muni (San Francisco) and TTC (Toronto) vehicles during any time interval (December 2017 - now).
 
 ### When should I use the API?
 
@@ -31,8 +31,6 @@ Stay tuned!
 ### How do I start?
 
 Try out a query here: https://bit.ly/2Os81Qv
-
-[October 17, 2018] Try out a query with PointReliability (https://github.com/trynmaps/orion/wiki/%5BArchived%5D-Point-Reliability) and with only one route requested here: https://bit.ly/2QZK5Ro
 
 It returns all Muni buses running on the 14, 14R, and 49 routes between 4pm and 6pm (US/Pacific) on March 28, 2018.
 
